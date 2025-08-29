@@ -5,24 +5,43 @@
 	<meta charset="UTF-8">
 	<meta http-equiv="X-UA-Compatible" content="IE=edge">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="style.css">
 	<title>Aula CSS - 1</title>
 </head>
+<style>
+	.card{
+		width:500px; 
+		height: fit-content; 
+		background-color: aliceblue; border-radius: 25px; 
+		border: solid 2px navy; 
+		margin: 20px; 
+		flex-direction: column; 
+		gap: 15px; 
+		padding: 20px 0px 20px 0px; 
+		display: flex;  
+		justify-content: center;
+		transition:  height 2s, ease-in-out 2s;
+	}
+	.card:hover{
+		transform: rotate3d(0.50,1,1,180deg);
+		height: 400px;
+	}
+</style>
+<body style="display: flex; flex-direction: column; align-items: center; ">
 
-<body>
+	<div class="card">
 
-	<div style="width:500px; height: fit-content; background-color: aliceblue; border-radius: 25px; border: solid 8px gold; margin: 20px">
-
-		<div style="width: 100px; height: 100px; border-radius: 50%;">
+		<div style="width: 100px; height: 100px; border-radius: 50%; ">
 			<img style="width: 100%;  height: 100%; margin-top: 20px;" src="https://cdn-icons-png.flaticon.com/512/706/706830.png" alt="">
 		</div>
 
 		<div>
 			<h1 style="font-family: monospace; font-size: 30px;">
-				Meu nome é: Adriana
+				Meu nome é: <span style="color: navy;">Adriana</span>
 			</h1>
 
 			<p style="font-family: monospace; font-size: 15px;">
-				Mensagem: A vida não é um morango!
+				Mensagem: <span style="color: navy"> A vida não é um morango!</span>
 			</p>
 		</div>
 	</div>
@@ -45,5 +64,4 @@
 	</div>
 
 </body>
-
 </html>
